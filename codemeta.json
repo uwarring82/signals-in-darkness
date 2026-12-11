@@ -8,6 +8,9 @@
   "dateCreated": "2026-09-02",
   "datePublished": "2026-09-05",
   "codeRepository": "https://github.com/uwarring82/signals-in-darkness",
+  "relatedLink": [
+    "https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds"
+  ],
   "license": "https://spdx.org/licenses/Apache-2.0",
   "programmingLanguage": "Python 3.12",
   "softwareRequirements": [
