@@ -5,6 +5,7 @@ listed under Planned and are not claimed as history.
 
 ## Unreleased (after `repo-v0.2.0`)
 
+- Linked the related project [From Hahn to Twirling in 60 Seconds](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds) from the README, the plain-language status page and the CodeMeta record. No scientific claim changed.
 - Public site enhancement: tutorial notebooks 00 and 01 are rendered as readable GitHub Pages
   articles directly from their committed cells and outputs. Six PNG outputs are extracted
   byte-for-byte, numerical output remains visible, and calculation code is collapsed rather than

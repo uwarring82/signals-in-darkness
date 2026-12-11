@@ -31,6 +31,10 @@ additionally depends on the admissible baseline and interrogation-time scan.
 
 Claim-level status lives in `ledgers/status.yaml`. Anything on a website or in plain-language material is a projection of that ledger.
 
+## Related project
+
+[From Hahn to Twirling in 60 Seconds](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds) compares a spin echo with a channel twirl and proposes [two tests with a single ²⁵Mg⁺ ion](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds/blob/8b9e667/twirling-in-sensing.md#two-tests-for-the-magnesium-ion) on binary single-shot records. It shares this project's questions about stopping rules, error rates and drift; a [review note on sequential hypothesis testing](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds/blob/2fb40af/reviews/2026-12-11-sequential-testing.md) sets the two side by side.
+
 ## Start here
 
 The **[project website](https://uwarring82.github.io/signals-in-darkness/)** presents the current

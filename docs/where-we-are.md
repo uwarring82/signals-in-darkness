@@ -245,6 +245,10 @@ of kind behind what looked like a change of degree.
 
 ## Where to go next
 
+- **[From Hahn to Twirling in 60 Seconds](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds)** — a related project that proposes
+  [two Ramsey tests with a single magnesium ion](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds/blob/8b9e667/twirling-in-sensing.md#two-tests-for-the-magnesium-ion). A
+  [review note](https://github.com/uwarring82/from-hahn-to-twirling-in-60-seconds/blob/2fb40af/reviews/2026-12-11-sequential-testing.md) asks what a stopping rule would save there and where the two projects
+  overlap, including the choice of operating point.
 - **[The tutorial sequence](tutorials/index.md)** — starts with a coin toss and no physics.
   [Tutorial 00](tutorials/00-how-many-coin-tosses.md) asks how many tosses it takes to notice a
   change; [tutorial 01](tutorials/01-when-the-coin-has-memory.md) asks what changes when the
